@@ -1,3 +1,4 @@
+import "./../styles/skills.css";
 import { motion } from "framer-motion";
 
 import {
