@@ -1,0 +1,134 @@
+.timeline-section{
+    padding:110px 8%;
+    background:#ffffff;
+}
+
+.timeline-section h2{
+    text-align:center;
+    font-size:48px;
+    margin:20px 0 70px;
+    color:#111827;
+}
+
+.timeline{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+    width:4px;
+    height:100%;
+    background:linear-gradient(#7c3aed,#a855f7);
+}
+
+.timeline-item{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-dot{
+    width:22px;
+    height:22px;
+    background:#8b22f5;
+    border:5px solid white;
+    border-radius:50%;
+    position:absolute;
+    top:35px;
+    right:-13px;
+    box-shadow:0 0 20px rgba(139,34,245,.4);
+}
+
+.timeline-item:nth-child(even) .timeline-dot{
+    left:-10px;
+}
+
+.timeline-content{
+    background:white;
+    padding:28px;
+    border-radius:18px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.timeline-content span{
+    color:#8b22f5;
+    font-weight:700;
+}
+
+.timeline-content h3{
+    margin:12px 0 6px;
+    color:#111827;
+}
+
+.timeline-content h4{
+    color:#6b7280;
+    margin-bottom:15px;
+}
+
+.timeline-content p{
+    color:#555;
+    line-height:1.8;
+}
+
+@media(max-width:900px){
+
+.timeline::before{
+left:20px;
+}
+
+.timeline-item{
+width:100%;
+left:0 !important;
+padding-left:60px;
+padding-right:0;
+text-align:left !important;
+}
+
+.timeline-dot{
+left:10px !important;
+right:auto;
+}
+
+.timeline-section h2{
+font-size:35px;
+}
+
+}
+
+.timeline-year {
+  color: #8b22f5;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.timeline-university {
+  color: #6b7280;
+  font-size: 15px;
+  margin-top: 5px;
+}
+
+.timeline-marks {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 6px 14px;
+  border-radius: 30px;
+  background: #f3e8ff;
+  color: #7c3aed;
+  font-weight: 800;
+  font-size: 14px;
+}

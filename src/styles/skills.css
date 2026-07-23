@@ -1,0 +1,133 @@
+.skills-section {
+  padding: 110px 8%;
+  background: #f8fafc;
+  text-align: center;
+}
+
+/* Premium MY SKILLS title */
+.section-title {
+  position: relative;
+  display: inline-block;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+
+  background: linear-gradient(
+    90deg,
+    #7c3aed,
+    #a855f7,
+    #ec4899,
+    #38bdf8,
+    #7c3aed
+  );
+
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  animation: gradientMove 6s linear infinite,
+             floatTitle 3s ease-in-out infinite;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  width: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #7c3aed, #ec4899);
+  border-radius: 30px;
+  transform: translateX(-50%);
+  animation: underlineGrow 1.4s forwards;
+}
+
+.skills-section h2 {
+  font-size: 48px;
+  margin: 35px 0 15px;
+  color: #111827;
+  font-weight: 800;
+}
+
+.skills-text {
+  max-width: 700px;
+  margin: auto;
+  color: #6b7280;
+  line-height: 1.8;
+  margin-bottom: 60px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+}
+
+.skill-box {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 35px 20px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.skill-box:hover {
+  box-shadow: 0 25px 60px rgba(124, 58, 237, 0.25);
+}
+
+.skill-icon {
+  font-size: 52px;
+  color: #8b22f5;
+  margin-bottom: 20px;
+}
+
+.skill-box h3 {
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Animations */
+@keyframes gradientMove {
+  from {
+    background-position: 0%;
+  }
+
+  to {
+    background-position: 300%;
+  }
+}
+
+@keyframes floatTitle {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes underlineGrow {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-section h2 {
+    font-size: 35px;
+  }
+
+  .section-title {
+    font-size: 22px;
+    letter-spacing: 3px;
+  }
+}

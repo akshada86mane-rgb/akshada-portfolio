@@ -1,0 +1,135 @@
+.navbar {
+  width: 100%;
+  min-height: 95px;
+  padding: 0 6%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 999;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo span {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+  box-shadow: 0 10px 25px rgba(124, 58, 237, 0.35);
+}
+
+.logo h2 {
+  font-size: 32px;
+  color: #7c3aed;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+  align-items: center;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 700;
+  padding: 14px 22px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: white;
+}
+
+.nav-icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav-icons a {
+  color: #111827;
+  font-size: 23px;
+  transition: 0.3s ease;
+}
+
+.menu-icon {
+  display: none;
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: #7c3aed;
+  cursor: pointer;
+  z-index: 1002;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    min-height: 75px;
+    padding: 15px 6%;
+  }
+
+  .logo span {
+    width: 45px;
+    height: 45px;
+    font-size: 20px;
+  }
+
+  .logo h2 {
+    font-size: 25px;
+  }
+
+  .menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-icons {
+    display: none;
+  }
+
+  .nav-links {
+    display: none !important;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    gap: 0;
+    padding: 18px 0;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  }
+
+  .nav-links.active {
+    display: flex !important;
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 15px;
+    font-size: 16px;
+  }
+}

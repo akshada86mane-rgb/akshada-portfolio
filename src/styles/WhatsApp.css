@@ -1,0 +1,60 @@
+.whatsapp-btn{
+    position:fixed;
+    right:30px;
+    bottom:30px;
+
+    width:65px;
+    height:65px;
+
+    border-radius:50%;
+    background:#25D366;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    font-size:36px;
+
+    text-decoration:none;
+
+    box-shadow:0 10px 30px rgba(37,211,102,.45);
+
+    z-index:9999;
+
+    animation:whatsappFloat 2s infinite;
+    transition:.3s;
+}
+
+.whatsapp-btn:hover{
+    transform:scale(1.12);
+    box-shadow:0 15px 40px rgba(37,211,102,.6);
+}
+
+@keyframes whatsappFloat{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+.whatsapp-btn{
+width:55px;
+height:55px;
+font-size:30px;
+right:18px;
+bottom:18px;
+}
+
+}
