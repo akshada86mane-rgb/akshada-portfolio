@@ -1,5 +1,6 @@
 import "./../styles/About.css";
 import { motion } from "framer-motion";
+import { FaDownload } from "react-icons/fa";
 
 function About() {
   return (
@@ -44,14 +45,27 @@ function About() {
           <strong>Full Stack Developer.</strong>
         </p>
 
-        <a
-          href="/Akshada_S_Mane_Resume.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="about-btn"
+       <a
+          href={`${import.meta.env.BASE_URL}Akshada_S_Mane_Resume.pdf`}
+          download
+          className="download-resume-btn"
+          style={{
+    display: "inline-flex",
+    alignItems: "center",
+    gap: "10px",
+    padding: "16px 35px",
+    background: "linear-gradient(135deg,#7b2ff7,#b84dff)",
+    color: "#fff",
+    textDecoration: "none",
+    borderRadius: "12px",
+    fontWeight: "700",
+    fontSize: "18px",
+    boxShadow: "0 10px 25px rgba(123,47,247,.35)",
+  }}
         >
+          <FaDownload className="download-icon" />
           Download Resume
-        </a>
+       </a>
       </motion.div>
 
       <motion.div

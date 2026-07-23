@@ -37,14 +37,17 @@ function Hero() {
         >
           <a href="#contact" className="say-btn">Say Hello!</a>
 
-          <a
-             href={`${import.meta.env.BASE_URL}Akshada_S_Mane_Resume.pdf`}
-             download
+         <a
+            href={`${import.meta.env.BASE_URL}Akshada_S_Mane_Resume.pdf`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="resume-btn"
           >
-             Resume
+           <FaDownload /> Resume
          </a>
         </motion.div>
-
+           
+           
         <div className="hero-socials">
           <a
             href="https://github.com/akshada86mane-rgb"

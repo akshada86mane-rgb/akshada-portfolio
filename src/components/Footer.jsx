@@ -86,12 +86,26 @@ function Footer() {
           </div>
 
           <a
-            href="/resume.pdf"
-            target="_blank"
-            className="resume-footer"
-          >
-            Download Resume
-          </a>
+                    href={`${import.meta.env.BASE_URL}Akshada_S_Mane_Resume.pdf`}
+                    download
+                    className="download-resume-btn"
+                    style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "10px",
+              padding: "16px 35px",
+              background: "linear-gradient(135deg,#7b2ff7,#b84dff)",
+              color: "#fff",
+              textDecoration: "none",
+              borderRadius: "12px",
+              fontWeight: "700",
+              fontSize: "18px",
+              boxShadow: "0 10px 25px rgba(123,47,247,.35)",
+            }}
+                  >
+                    
+                    Download Resume
+                 </a>
 
         </div>
 
