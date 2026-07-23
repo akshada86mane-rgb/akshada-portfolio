@@ -1,6 +1,11 @@
-import "./../styles/Navbar.css";
 import { useState } from "react";
-import { FaGithub, FaLinkedin, FaEnvelope, FaBars, FaTimes } from "react-icons/fa";
+import {
+  FaGithub,
+  FaLinkedin,
+  FaEnvelope,
+  FaBars,
+  FaTimes,
+} from "react-icons/fa";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -23,19 +28,68 @@ function Navbar() {
       </button>
 
       <ul className={menuOpen ? "nav-links active" : "nav-links"}>
-        <li><a href="#home" className="active" onClick={closeMenu}>Home</a></li>
-        <li><a href="#about" onClick={closeMenu}>About</a></li>
-        <li><a href="#timeline" onClick={closeMenu}>Timeline</a></li>
-        <li><a href="#skills" onClick={closeMenu}>Skills</a></li>
-        <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
-        <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
-        
+        <li>
+          <a href="#home" className="active" onClick={closeMenu}>
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a href="#about" onClick={closeMenu}>
+            About
+          </a>
+        </li>
+
+        <li>
+          <a href="#timeline" onClick={closeMenu}>
+            Timeline
+          </a>
+        </li>
+
+        <li>
+          <a href="#skills" onClick={closeMenu}>
+            Skills
+          </a>
+        </li>
+
+        <li>
+          <a href="#projects" onClick={closeMenu}>
+            Projects
+          </a>
+        </li>
+
+        <li>
+          <a href="#contact" onClick={closeMenu}>
+            Contact
+          </a>
+        </li>
       </ul>
 
       <div className="nav-icons">
-        <a href="mailto:akshada86mane@gmail.com"><FaEnvelope /></a>
-        <a  href="https://www.linkedin.com/in/akshada-mane-7ab819249?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer"><FaLinkedin /></a>
-        <a href="https://github.com/akshada86mane-rgb" target="_blank" rel="noopener noreferrer"><FaGithub /></a>
+        <a
+          href="mailto:akshada86mane@gmail.com"
+          aria-label="Email Akshada"
+        >
+          <FaEnvelope />
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/akshada-mane-7ab819249"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <FaLinkedin />
+        </a>
+
+        <a
+          href="https://github.com/akshada86mane-rgb"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <FaGithub />
+        </a>
       </div>
     </nav>
   );
