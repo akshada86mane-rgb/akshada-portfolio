@@ -96,9 +96,12 @@ function Hero() {
         animate={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.9 }}
       >
-        <div className="photo-card">
-          <img src="/profile.jpg" alt="Akshada Mane" />
-        </div>
+      <div className="photo-card">
+        <img
+           src={`${import.meta.env.BASE_URL}profile.jpg`}
+           alt="Akshada Mane"
+        />
+      </div>
       </motion.div>
     </section>
   );
