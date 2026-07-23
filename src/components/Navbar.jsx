@@ -1,4 +1,4 @@
-import "./../styles/Navbar.css";
+import "./../styles/navbar.css";
 import { useState } from "react";
 import { FaGithub, FaLinkedin, FaEnvelope, FaBars, FaTimes } from "react-icons/fa";
 
